@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HiBiscuit SA — Small-batch hibiscus teas, iced teas, syrups and jams made in Johannesburg. Eight bold flavours rooted in African taste.">
+  <title>HiBiscuit — South African Hibiscus Teas, Syrups &amp; Jams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600;700&family=Josefin+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" data-tab="home" href="#">
+      <span class="nav__logo-hi">Hi</span><span class="nav__logo-biscuit">Biscuit</span>
+    </a>
+
+    <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav__tabs" id="nav-tabs" role="tablist">
+      <button class="nav__tab active" data-tab="home"     role="tab">Home</button>
+      <button class="nav__tab"        data-tab="flavours" role="tab">Flavours</button>
+      <button class="nav__tab"        data-tab="about"    role="tab">About</button>
+      <button class="nav__tab"        data-tab="find-us"  role="tab">Find Us</button>
+      <button class="nav__tab"        data-tab="order"    role="tab">Order</button>
+    </div>
+
+    <a class="btn btn--pink nav__cta"
+       href="https://wa.me/27665407234?text=HiBiscuit.%20I%20want%20to%20order."
+       target="_blank" rel="noopener">
+      Order on WhatsApp
+    </a>
+  </div>
+</nav>
+
+<main class="main">
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     HOME TAB
+═══════════════════════════════════════════════════════════════════════════ -->
+<section class="tab-panel active" id="tab-home" role="tabpanel">
+
+  <!-- HERO ───────────────────────────────────────────────────────────── -->
+  <div class="hero">
+    <img class="hero__scene"
+         src="./assets/web/tea_party_web.webp"
+         alt="All eight HiBiscuit ladies at the tea table"
+         fetchpriority="high"
+         width="1600" height="900"
+         loading="eager">
+    <div class="hero__overlay">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Small-batch &middot; Johannesburg &middot; South Africa</p>
+        <h1 class="hero__title">
+          Hibiscus.<br>
+          Brewed<br>
+          <em>right.</em>
+        </h1>
+        <p class="hero__body">
+          Teas, iced teas, syrups and jams made from the bold flavours Africa already knows.
+          Small-batch, locally produced, unapologetically South African.
+        </p>
+        <div class="hero__ctas">
+          <a class="btn btn--white"
+             href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20order.%20Can%20you%20share%20the%20current%20range%20and%20pricing%3F"
+             target="_blank" rel="noopener">
+            Order on WhatsApp
+          </a>
+          <button class="btn btn--light-hero" data-tab="flavours">Browse Flavours</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS ────────────────────────────────────────────────────────── -->
+  <div class="products section">
+    <div class="section__header">
+      <p class="section__label">What we make</p>
+      <h2 class="section__title">Four formats. Eight flavours.<br>One very good cup.</h2>
+    </div>
+    <div class="products__grid">
+      <div class="product-card">
+        <h3 class="product-card__name">Hot Teas</h3>
+        <p class="product-card__desc">Brewed from hibiscus and botanicals. Bold enough for mornings, gentle enough for evenings. Available in a range of flavours.</p>
+      </div>
+      <div class="product-card">
+        <h3 class="product-card__name">Iced Teas</h3>
+        <p class="product-card__desc">Brewed properly and served cold. No concentrates, no artificial sweeteners. Just flavour that holds up on ice.</p>
+      </div>
+      <div class="product-card">
+        <h3 class="product-card__name">Syrups</h3>
+        <p class="product-card__desc">Mix into sparkling water. Add to cocktails. Drizzle on pancakes. The most versatile thing in your fridge.</p>
+      </div>
+      <div class="product-card">
+        <h3 class="product-card__name">Jams</h3>
+        <p class="product-card__desc">Small-batch hibiscus jams in limited quantities. Spread them, gift them, or eat them straight from the jar. We don't judge.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW TO BUY ──────────────────────────────────────────────────────── -->
+  <div class="how-to-buy section">
+    <div class="section__header">
+      <p class="section__label">How to order</p>
+      <h2 class="section__title">Buying HiBiscuit is<br>genuinely easy.</h2>
+    </div>
+    <div class="how-to-buy__steps">
+      <div class="step">
+        <span class="step__num">01</span>
+        <h3 class="step__title">Browse the range</h3>
+        <p class="step__desc">Check out our teas, iced teas, syrups and jams across eight flavours. Find what calls to you — or let us make a suggestion.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">02</span>
+        <h3 class="step__title">WhatsApp your order</h3>
+        <p class="step__desc">Tell us what you want. We'll confirm availability, quantities and pricing in the chat. No web cart, no checkout friction.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">03</span>
+        <h3 class="step__title">Collect or deliver</h3>
+        <p class="step__desc">Pick up directly in Johannesburg, catch us at a market, or arrange delivery. We'll sort the details with you personally.</p>
+      </div>
+    </div>
+    <div class="how-to-buy__cta">
+      <a class="btn btn--pink btn--lg"
+         href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20order.%20Can%20you%20share%20the%20current%20range%20and%20pricing%3F"
+         target="_blank" rel="noopener">
+        Start a WhatsApp Order &rarr;
+      </a>
+    </div>
+  </div>
+
+  <!-- PROOF STRIP ─────────────────────────────────────────────────────── -->
+  <div class="proof">
+    <div class="proof__items">
+      <div class="proof__item">
+        <span class="proof__number">8</span>
+        <span class="proof__label">Flavours</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__item">
+        <span class="proof__number">4</span>
+        <span class="proof__label">Product types</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__item">
+        <span class="proof__number">100%</span>
+        <span class="proof__label">South African</span>
+      </div>
+      <div class="proof__divider"></div>
+      <div class="proof__item">
+        <span class="proof__number">Small-batch</span>
+        <span class="proof__label">Always</span>
+      </div>
+    </div>
+  </div>
+
+</section><!-- /HOME -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     FLAVOURS TAB
+═══════════════════════════════════════════════════════════════════════════ -->
+<section class="tab-panel" id="tab-flavours" role="tabpanel">
+
+  <div class="flavours-hero section">
+    <div class="section__header section__header--center">
+      <p class="section__label">The range</p>
+      <h2 class="section__title">Eight flavours.<br>All worth your while.</h2>
+      <p class="section__sub">Each one built around hibiscus, shaped by something else entirely. Bold, honest, made in small batches in Johannesburg.</p>
+    </div>
+  </div>
+
+  <!-- Cards are generated by script.js -->
+  <div class="flavours__grid" id="flavours-grid" aria-label="HiBiscuit flavour range"></div>
+
+</section><!-- /FLAVOURS -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     ABOUT TAB
+═══════════════════════════════════════════════════════════════════════════ -->
+<section class="tab-panel" id="tab-about" role="tabpanel">
+
+  <!-- ORIGIN STORY ────────────────────────────────────────────────────── -->
+  <div class="about-hero">
+    <div class="about-hero__content">
+      <p class="section__label">Our story</p>
+      <h2 class="about-hero__title">
+        Started from a joke.<br>
+        Stayed because<br>
+        <em>it worked.</em>
+      </h2>
+      <div class="about-hero__body">
+        <p>HiBiscuit started in 2025 as a name that made someone laugh. The kind of name you put on something as a placeholder and never change. It stuck. The business stuck. The flavour stuck.</p>
+        <p>We're a family-run business based in Johannesburg, making small-batch hibiscus teas, iced teas, syrups and jams from locally sourced ingredients. We started during a financially precarious period — not a detail we're embarrassed about. It's the context that explains why we care so much about building this properly.</p>
+        <p>Hibiscus is already an everyday flavour across much of Africa — in <em>bissap</em>, in <em>zobo</em>, in <em>karkad&eacute;</em>. South Africa is one of the few African markets where it still feels like a novelty. We're here to change that. Not as a wellness trend. As a flavour that belongs here.</p>
+      </div>
+      <button class="btn btn--outline" data-tab="order">Get in touch</button>
+    </div>
+
+    <div class="about-hero__image">
+      <img src="./portraits/liquorice.webp"
+           alt="The Liquorice Lady — HiBiscuit"
+           loading="lazy">
+    </div>
+  </div>
+
+  <!-- VALUES ──────────────────────────────────────────────────────────── -->
+  <div class="values section">
+    <div class="section__header section__header--center">
+      <p class="section__label">What we stand for</p>
+      <h2 class="section__title">The things we won't<br>compromise on.</h2>
+    </div>
+    <div class="values__grid">
+      <div class="value-card" style="--val-color: var(--sig)">
+        <h3>Local first</h3>
+        <p>Made in Johannesburg, with South African ingredients where possible. We buy local because it matters, not because it looks good on a label.</p>
+      </div>
+      <div class="value-card" style="--val-color: var(--mint)">
+        <h3>Small-batch integrity</h3>
+        <p>We make small quantities carefully, not large quantities carelessly. Every batch is handled by people who care what's in it.</p>
+      </div>
+      <div class="value-card" style="--val-color: var(--lavender)">
+        <h3>Responsible sourcing</h3>
+        <p>We're not perfect, but we're working at it. Ingredients are sourced responsibly where possible, and we're always trying to do better.</p>
+      </div>
+      <div class="value-card" style="--val-color: var(--galangal)">
+        <h3>Environmental care</h3>
+        <p>Minimal packaging where it makes sense. Conscious decisions about what we use. We try to do our part.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MISSION ─────────────────────────────────────────────────────────── -->
+  <div class="mission section">
+    <div class="mission__inner">
+      <div class="mission__text">
+        <p class="section__label">The bigger picture</p>
+        <h2 class="mission__title">Africa knows hibiscus.<br>South Africa should too.</h2>
+        <p>Hibiscus has been in kitchens, markets and cups across West and East Africa for generations. In South Africa, it's still treated as something exotic. We think that's a gap worth closing — one small batch at a time, in one city that loves its food.</p>
+        <p>The goal is national. Johannesburg first, then further. If you're reading this from Cape Town, we're coming.</p>
+      </div>
+      <div class="mission__image">
+        <img src="./portraits/hibiscus.webp"
+             alt="The Hibiscus Lady — HiBiscuit"
+             loading="lazy">
+      </div>
+    </div>
+  </div>
+
+</section><!-- /ABOUT -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     FIND US TAB
+═══════════════════════════════════════════════════════════════════════════ -->
+<section class="tab-panel" id="tab-find-us" role="tabpanel">
+
+  <div class="find-hero section">
+    <div class="section__header section__header--center">
+      <p class="section__label">Where to find us</p>
+      <h2 class="section__title">We're in Johannesburg.<br>We're expanding.</h2>
+      <p class="section__sub">Catch us at markets, find us at select stockists, or just WhatsApp us directly. We'll always tell you where the nearest option is.</p>
+    </div>
+  </div>
+
+  <div class="find-grid">
+    <div class="find-block">
+      <div class="find-block__header" style="background: var(--sig)">
+        <h3>Markets &amp; Pop-ups</h3>
+        <p>Where you can taste before you buy</p>
+      </div>
+      <div class="find-block__list">
+        <div class="find-block__item">
+          <strong>Neighbourgoods Market</strong>
+          <span>Saturdays, Braamfontein</span>
+        </div>
+        <div class="find-block__item">
+          <strong>The Market on Main</strong>
+          <span>Sundays, Maboneng</span>
+        </div>
+        <div class="find-block__item placeholder">
+          <strong>More markets added regularly</strong>
+          <span>Follow our Instagram for updates</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="find-block">
+      <div class="find-block__header" style="background: var(--lavender)">
+        <h3>Retail Stockists</h3>
+        <p>Johannesburg — and growing</p>
+      </div>
+      <div class="find-block__list">
+        <div class="find-block__item">
+          <strong>[Stockist Name]</strong>
+          <span>Area, Johannesburg</span>
+        </div>
+        <div class="find-block__item">
+          <strong>[Stockist Name]</strong>
+          <span>Area, Johannesburg</span>
+        </div>
+        <div class="find-block__item placeholder">
+          <strong>Interested in stocking HiBiscuit?</strong>
+          <a class="link"
+             href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20stock%20HiBiscuit%20in%20my%20shop."
+             target="_blank" rel="noopener">Get in touch &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="find-block">
+      <div class="find-block__header" style="background: var(--mint)">
+        <h3>Delivery &amp; Collection</h3>
+        <p>We'll work something out</p>
+      </div>
+      <div class="find-block__list">
+        <div class="find-block__item">
+          <strong>Collection in Johannesburg</strong>
+          <span>Free. Arrange a time via WhatsApp.</span>
+        </div>
+        <div class="find-block__item">
+          <strong>Joburg delivery</strong>
+          <span>Available above a minimum order. Ask us.</span>
+        </div>
+        <div class="find-block__item">
+          <strong>National shipping</strong>
+          <span>Available on request. We'll find a way.</span>
+        </div>
+      </div>
+    </div>
+  </div><!-- /find-grid -->
+
+  <!-- CAPE TOWN COMING SOON ───────────────────────────────────────────── -->
+  <div class="coming-soon section">
+    <div class="coming-soon__inner">
+      <img class="coming-soon__lady"
+           src="./portraits/lavender.webp"
+           alt="The Lavender Lady — HiBiscuit"
+           loading="lazy">
+      <div class="coming-soon__text">
+        <p class="section__label" style="color: var(--lavender)">Coming soon</p>
+        <h2>Cape Town,<br>we see you.</h2>
+        <p>The goal is national. We're starting in Johannesburg and building outward. Cape Town is very much in the plan — just not yet on the shelf. Let us know you're waiting.</p>
+        <a class="btn btn--light"
+           href="https://wa.me/27665407234?text=HiBiscuit.%20Please%20add%20me%20to%20the%20Cape%20Town%20waitlist."
+           target="_blank" rel="noopener">
+          Join the Cape Town waitlist
+        </a>
+      </div>
+    </div>
+  </div>
+
+</section><!-- /FIND US -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     ORDER TAB
+═══════════════════════════════════════════════════════════════════════════ -->
+<section class="tab-panel" id="tab-order" role="tabpanel">
+
+  <!-- ORDER HERO ──────────────────────────────────────────────────────── -->
+  <div class="order-hero section">
+    <div class="order-hero__inner">
+      <div class="order-hero__text">
+        <p class="section__label">The easiest way</p>
+        <h2 class="order-hero__title">Order on WhatsApp.<br>It's that simple.</h2>
+        <p>No checkout. No account. No cart abandonment. Just tell us what you want and we'll sort it — personally, in a chat, like a human business.</p>
+        <a class="btn btn--white btn--lg"
+           href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20order.%20Can%20you%20share%20the%20current%20range%20and%20pricing%3F"
+           target="_blank" rel="noopener">
+          Open WhatsApp Chat &rarr;
+        </a>
+        <p class="order-hero__note">We typically respond within a few hours during business hours.</p>
+      </div>
+      <div class="order-hero__image">
+        <img src="./portraits/mint.webp"
+             alt="The Mint Lady — HiBiscuit"
+             loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS ────────────────────────────────────────────────────── -->
+  <div class="order-steps section">
+    <div class="section__header section__header--center">
+      <p class="section__label">How it works</p>
+      <h2 class="section__title">Simple. On purpose.</h2>
+    </div>
+    <div class="order-steps__grid">
+      <div class="order-step">
+        <div class="order-step__num" style="background: var(--sig)">1</div>
+        <h3>Tell us what you want</h3>
+        <p>Browse the flavours, choose your format, and drop us a message on WhatsApp. No pressure, no minimum if you're just starting out.</p>
+      </div>
+      <div class="order-step">
+        <div class="order-step__num" style="background: var(--lavender)">2</div>
+        <h3>We confirm and price</h3>
+        <p>We'll confirm what's currently available, share pricing, and sort out quantities. No surprises. No hidden fees.</p>
+      </div>
+      <div class="order-step">
+        <div class="order-step__num" style="background: var(--mint)">3</div>
+        <h3>Collect or we deliver</h3>
+        <p>Pick up from us in Joburg, or we'll arrange delivery. Everything sorted in the chat before anything is finalised.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- OTHER ENQUIRIES ─────────────────────────────────────────────────── -->
+  <div class="enquiries section">
+    <div class="section__header section__header--center">
+      <p class="section__label">Other enquiries</p>
+      <h2 class="section__title">Stockists, collabs,<br>wholesale &amp; more.</h2>
+    </div>
+    <div class="enquiries__grid">
+      <a class="enquiry-card"
+         href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20enquire%20about%20stocking%20HiBiscuit."
+         target="_blank" rel="noopener">
+        <h3>Stock HiBiscuit</h3>
+        <p>Interested in having HiBiscuit in your shop, caf&eacute;, or restaurant? Let's talk.</p>
+        <span class="enquiry-card__link">WhatsApp us &rarr;</span>
+      </a>
+      <a class="enquiry-card"
+         href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20discuss%20a%20collaboration."
+         target="_blank" rel="noopener">
+        <h3>Collaborate with us</h3>
+        <p>Events, pop-ups, brand partnerships, or custom flavours for a special occasion.</p>
+        <span class="enquiry-card__link">WhatsApp us &rarr;</span>
+      </a>
+      <a class="enquiry-card"
+         href="https://wa.me/27665407234?text=HiBiscuit.%20I'd%20like%20to%20discuss%20a%20wholesale%20order."
+         target="_blank" rel="noopener">
+        <h3>Wholesale</h3>
+        <p>Larger quantities for retail, gifting, or events. We can discuss pricing and lead times.</p>
+        <span class="enquiry-card__link">WhatsApp us &rarr;</span>
+      </a>
+      <a class="enquiry-card" href="mailto:info@hibiscuit.co.za">
+        <h3>Email us</h3>
+        <p>Prefer email? We're at info@hibiscuit.co.za. We'll get back to you.</p>
+        <span class="enquiry-card__link">Send an email &rarr;</span>
+      </a>
+    </div>
+  </div>
+
+</section><!-- /ORDER -->
+
+</main>
+
+<!-- ═══ FOOTER ═════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo"><span>Hi</span>Biscuit</p>
+      <p class="footer__tagline">Small-batch hibiscus teas, syrups &amp; jams.<br>Made in Johannesburg. Rooted in Africa.</p>
+    </div>
+    <div class="footer__nav">
+      <h4>Explore</h4>
+      <ul>
+        <li><button class="footer__link" data-tab="home">Home</button></li>
+        <li><button class="footer__link" data-tab="flavours">Flavours</button></li>
+        <li><button class="footer__link" data-tab="about">About</button></li>
+        <li><button class="footer__link" data-tab="find-us">Find Us</button></li>
+        <li><button class="footer__link" data-tab="order">Order</button></li>
+      </ul>
+    </div>
+    <div class="footer__contact">
+      <h4>Get in touch</h4>
+      <a class="footer__whatsapp"
+         href="https://wa.me/27665407234"
+         target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="footer__email" href="mailto:info@hibiscuit.co.za">info@hibiscuit.co.za</a>
+      <div class="footer__socials">
+        <a class="footer__social" href="#" aria-label="Instagram">Instagram</a>
+        <a class="footer__social" href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <p>&copy; 2025 HiBiscuit SA. All rights reserved.</p>
+      <p>Made in South Africa. &hearts;</p>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
