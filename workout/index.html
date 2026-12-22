@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loaded</title>
+<meta name="claude:search" content="A personal workout app for a phone. It builds a guided session from where you are (hotel, home, gym or a run), the kit you have and the minutes you have, then logs sets with a rest timer and suggests the next weight or rep target. It also holds routines, body weight, runs and history. Yellow header with a barbell whose plates fill as each muscle group is trained. Similar to Hevy or Strong.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav" aria-label="Main">
+  <button data-a="tab" data-v="today">Today</button>
+  <button data-a="tab" data-v="routines">Routines</button>
+  <button data-a="tab" data-v="progress">Progress</button>
+</nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
