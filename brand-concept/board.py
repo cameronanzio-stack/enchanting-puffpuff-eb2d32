@@ -180,9 +180,15 @@ def lady(kind, x, y):
             a = math.radians(20 + i * 14)
             blob(cx + math.cos(a) * 34, y + 162 + math.sin(a) * 30, 5, 5, PAPER, INK, 1.5, n=6)
     if kind == "Liquorice":
-        poly([(cx - 42, y + 92), (cx - 30, y + 58), (cx + 4, y + 50), (cx + 36, y + 66), (cx + 43, y + 92), (cx + 6, y + 72)], hair, PAPER, 3)
-        for dx in (-42, 42):
-            blob(cx + dx, y + 132, 10, 12, "none", PAPER, 3.5)
+        # hijab: one cloth framing the face, closed under the chin and over the shoulders
+        outer = smooth([(cx, y + 42), (cx + 44, y + 58), (cx + 58, y + 104), (cx + 50, y + 146), (cx + 70, y + 188),
+                        (cx + 20, y + 196), (cx - 30, y + 192), (cx - 68, y + 184), (cx - 50, y + 144), (cx - 58, y + 102), (cx - 42, y + 58)])
+        face = smooth([(cx, y + 66), (cx + 27, y + 78), (cx + 34, y + 106), (cx + 23, y + 136), (cx, y + 148),
+                       (cx - 23, y + 136), (cx - 34, y + 105), (cx - 27, y + 78)])
+        path(outer + face, hair, PAPER, 3.5, 'fill-rule="evenodd"')
+        line([(cx - 30, y + 140), (cx + 4, y + 164), (cx + 44, y + 182)], PAPER, 3)
+        for dx in (-44, 44):
+            blob(cx + dx, y + 134, 9, 11, "none", PAPER, 3.5)
     if kind == "Galangal":
         poly([(cx - 42, y + 100), (cx - 32, y + 64), (cx + 4, y + 56), (cx + 38, y + 72), (cx + 42, y + 102), (cx + 10, y + 76)], hair, INK, 3.5)
         for dx in (-44, -34, 38, 47):
